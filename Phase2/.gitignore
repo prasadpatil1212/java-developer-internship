@@ -1,0 +1,6 @@
+/out/
+*.class
+students.csv
+.project
+.classpath
+.settings/
